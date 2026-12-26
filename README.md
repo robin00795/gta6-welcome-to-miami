@@ -1,8 +1,10 @@
-# Real Miami Logos for GTA VI
+# Welcome to Miami
+
+*Real brands and real Miami for GTA VI*
 
 ## ➡️ Download the mod
 
-Take `Real-Miami-Logos-1.0.zip` from the [releases page](../../releases/latest). The green "Code" button only gives this page and its pictures, which do not install.
+Take `Welcome-to-Miami-1.0.zip` from the [releases page](../../releases/latest). The green "Code" button only gives this page and its pictures, which do not install.
 
 Replaces the city's made-up brands with the real ones, and turns Vice City and Leonida into **Miami** and **Florida**.
 Works on GTA VI, Xbox build **1.0.2.1**, with a launcher that loads `.dll` mods. Offline only.

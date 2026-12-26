@@ -1,8 +1,8 @@
-# Real Miami Logos 1.0
+# Welcome to Miami 1.0
 
 This is the first release. It turns Vice City and Leonida into Miami and Florida, and puts real brands on the city's restaurants, gas stations, banks, malls, stores, landmarks, billboards and props.
 
-**Download:** `Real-Miami-Logos-1.0.zip` below. Unzip it, run `Installer.bat`, then empty your launcher's cache.
+**Download:** `Welcome-to-Miami-1.0.zip` below. Unzip it, run `Installer.bat`, then empty your launcher's cache.
 
 You need:
 - GTA VI, Xbox build 1.0.2.1;
