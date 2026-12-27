@@ -4,7 +4,7 @@
 
 ## ➡️ Download the mod
 
-Take `Welcome-to-Miami-1.1.zip` from the [releases page](../../releases/latest). The green "Code" button only gives this page and its pictures, which do not install.
+Take `Welcome-to-Miami-1.2.zip` from the [releases page](../../releases/latest). The green "Code" button only gives this page and its pictures, which do not install.
 
 Replaces the city's made-up brands with the real ones, and turns Vice City and Leonida into **Miami** and **Florida**.
 Works on GTA VI, Xbox build **1.0.2.1**, with a launcher that loads `.dll` mods. Offline only.
@@ -70,22 +70,22 @@ This mod leaves the cars alone. For real car badges and names, use [Real Car Log
 
 ## You need
 
-- GTA VI, Xbox build **1.0.2.1** exactly, with its original files.
-- A launcher that loads the `.dll` files of its `mods` folder: LMB, Beer, VIctory Suspect, VIctory, Vodka, Larp or Bandaid. Tested with LMB.
+- GTA VI, Xbox build **1.0.2.1**. With another version or changed game files, the installer tells you what differs and asks if you want to continue.
+- A launcher that loads the `.dll` files of its `mods` folder: VIctory Suspect, VIctory, Vodka, Larp, Bandaid, LMB (0.9 too), BEER, Hustler or Tequila. Seen in game with LMB 0.8.1 and BEER; LMB 0.9, Hustler and Tequila were only tested outside the game so far.
 - About 12 GB free on the drive of the `mods` folder.
 
 ## Install
 
 1. Close the game and its launcher.
 2. Unzip the whole folder somewhere, but not inside the `mods` folder.
-3. Run `Installer.bat`.
+3. Run `Install.bat`.
 4. Give it the game folder (the one with `game_scarlett_master.exe`), then the `mods` folder.
 5. Building takes about ten minutes.
 6. Empty your launcher's cache, if it has one (see below).
 
 **To update:** do the same. The installer replaces the older version.
 
-**To remove:** run `Desinstaller.bat`. The `mods` folder goes back to what it was.
+**To remove:** run `Uninstall.bat`. The `mods` folder goes back to what it was.
 
 ### Empty the cache after installing
 
@@ -101,7 +101,7 @@ Some launchers keep a copy of the game files. If you don't empty it, old signs c
 
 The download holds neither the game's models nor its pictures, only the changes. The installer reads **your** game files and builds the patches from them.
 
-The patches go to `mods\carswap` and are applied in memory by the carswap loader while the game runs. If a game file was changed by another mod, the installer stops instead of building a broken patch.
+The patches go to `mods\carswap` and are applied in memory by the carswap loader while the game runs. If a game file is not the expected one, the installer asks "Continue anyway? (y/n)": yes installs everything that still matches and keeps the original for the rest, no changes nothing.
 
 ## Known limits
 
@@ -114,7 +114,6 @@ The patches go to `mods\carswap` and are applied in memory by the carswap loader
 - Where a logo could not be redone cleanly, the game's original is kept. That covers gothic or engraved lettering and pictures too small for the logo.
 - Some brands have no real counterpart, so they stay as they are: cigar brands, radio stations, Los Santos and Liberty City references.
 - Another carswap mod that changes the same buildings or pictures may conflict. The installer warns you.
-- The carswap loader takes 128 patches in all. This mod and Real Car Logos 2.2 use 123 together, so there is little room for other carswap mods.
 - Offline only: the loader turns off the archive signature check in memory.
 - Windows may show a warning, because the program is not signed.
 - If nothing shows in game, look at `mods\carswap\carswap.log`.
