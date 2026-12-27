@@ -4,7 +4,7 @@
 
 ## ➡️ Download the mod
 
-Take `Welcome-to-Miami-1.0.zip` from the [releases page](../../releases/latest). The green "Code" button only gives this page and its pictures, which do not install.
+Take `Welcome-to-Miami-1.1.zip` from the [releases page](../../releases/latest). The green "Code" button only gives this page and its pictures, which do not install.
 
 Replaces the city's made-up brands with the real ones, and turns Vice City and Leonida into **Miami** and **Florida**.
 Works on GTA VI, Xbox build **1.0.2.1**, with a launcher that loads `.dll` mods. Offline only.
@@ -43,7 +43,9 @@ This mod leaves the cars alone. For real car badges and names, use [Real Car Log
 
 **Malls and stores**
 - Malls: Sawgrass Mills, Dolphin Mall and Bayside, with their store signs and directories.
-- Stores: Nike, Foot Locker, Champs Sports, Dick's, Macy's, Gap, Victoria's Secret, Levi's, Polo Ralph Lauren, Dior, Prada, Omega, Swarovski, Massimo Dutti, Apple, UGG, Jamba and more.
+- Mall stores: Nike, Foot Locker, Champs Sports, Dick's, Macy's, Gap, Victoria's Secret, Levi's, Polo Ralph Lauren, Dior, Prada, Omega, Swarovski, Massimo Dutti, Apple, UGG, Jamba and more.
+- New in 1.1, in the malls: Bath & Body Works, Hollister, H&M, Coach, Sephora, Pandora, Anthropologie, Kate Spade, Barnes & Noble, Cinnabon and Auntie Anne's.
+- New in 1.1, the shops of the towns: Louis Vuitton, Gucci, Tiffany & Co., Zara, Zumiez, Sunglass Hut, GameStop, Best Buy, CVS, Walgreens, Waffle House, IHOP and Krispy Kreme.
 
 **Landmarks**
 - Kaseya Center, Hard Rock Stadium, Miami Arts Center, Jackson Memorial and Hampton Inn.
@@ -61,7 +63,7 @@ This mod leaves the cars alone. For real car badges and names, use [Real Car Log
 - Also Miami Dolphins jerseys, Rolex watches, Marlboro packs, Fox News microphones and Telemundo screens.
 
 **From afar**
-- Signs keep the real brand at a distance too, not only up close.
+- Signs keep the real brand at a distance too, not only up close. Version 1.1 redoes 156 more far models and about 900 far pictures, such as the hotels at the edge of town.
 
 **Game files**
 - No game file is modified: the changes are applied in memory.
@@ -105,11 +107,14 @@ The patches go to `mods\carswap` and are applied in memory by the carswap loader
 
 - Dialogue, missions and subtitles keep the original names.
 - Phone app names and icons are not in this package.
+- About fifty small shops keep their made-up name, because no clean real logo was found for them.
 - Truck and bus liveries are in the Real Car Logos mod.
-- A few signs still show the old name from afar or have a wrong colour, such as Break Inn, the mall's Taco Bell and GEICO.
+- Some painted signs and adverts still show the old name from afar. Most are tiny.
+- A few posters are still the game's own, such as eCola, Pisswasser, Sprunk and Logger.
 - Where a logo could not be redone cleanly, the game's original is kept. That covers gothic or engraved lettering and pictures too small for the logo.
 - Some brands have no real counterpart, so they stay as they are: cigar brands, radio stations, Los Santos and Liberty City references.
 - Another carswap mod that changes the same buildings or pictures may conflict. The installer warns you.
+- The carswap loader takes 128 patches in all. This mod and Real Car Logos 2.2 use 123 together, so there is little room for other carswap mods.
 - Offline only: the loader turns off the archive signature check in memory.
 - Windows may show a warning, because the program is not signed.
 - If nothing shows in game, look at `mods\carswap\carswap.log`.
