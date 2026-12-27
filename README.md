@@ -103,6 +103,18 @@ The download holds neither the game's models nor its pictures, only the changes.
 
 The patches go to `mods\carswap` and are applied in memory by the carswap loader while the game runs. If a game file is not the expected one, the installer asks "Continue anyway? (y/n)": yes installs everything that still matches and keeps the original for the rest, no changes nothing.
 
+## Source code
+
+The code of everything that runs on your PC is in [`src`](src):
+
+- [`src/loader`](src/loader): `carswap.dll`, the loader that applies the patches in memory (C).
+- [`src/installer`](src/installer): the installer, named `city-installer.exe` in the download (Rust).
+- [`src/vicerpf-core`](src/vicerpf-core): reads the game archives, modified from vicerpf (MIT).
+
+Each `build.cmd` compiles its part. It needs Visual Studio (C++ tools), and Rust for the installer. [`package`](package) holds the two `.bat` files of the download. [Real Car Logos](https://github.com/robin00795/gta6-real-car-logos) uses the same loader and installer.
+
+`ville.pak`, in the zip of the [Releases page](https://github.com/robin00795/gta6-welcome-to-miami/releases/latest), holds the changes to the models and pictures. It is data, not code, and too big for this repository.
+
 ## Known limits
 
 - Dialogue, missions and subtitles keep the original names.
