@@ -11,13 +11,14 @@ Works on GTA VI, Xbox build **1.0.2.1**, with a launcher that loads `.dll` mods.
 
 This mod leaves the cars alone. For real car badges and names, use [Real Car Logos](https://github.com/robin00795/gta6-real-car-logos): the two mods work together.
 
-![Hard Rock Cafe at Bayside](docs/images/hard-rock-cafe.jpg)
+![Kaseya Center](docs/images/kaseya-center.jpg)
 
 ## Screenshots
 
 | | |
 |---|---|
-| ![Nathan's Famous downtown](docs/images/nathans-famous.jpg) | ![Kaseya Center](docs/images/kaseya-center.jpg) |
+| ![Starbucks downtown](docs/images/starbucks.jpg) | ![Hard Rock Cafe at Bayside](docs/images/hard-rock-cafe.jpg) |
+| ![Nathan's Famous downtown](docs/images/nathans-famous.jpg) | |
 
 ## What it does
 
