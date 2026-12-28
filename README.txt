@@ -1,4 +1,4 @@
-WELCOME TO MIAMI - version 1.2
+WELCOME TO MIAMI - version 1.3
 (Version francaise plus bas)
 
 Replaces the city's made-up brands with the real ones, and Vice City / Leonida with Miami / Florida.
@@ -13,6 +13,9 @@ WHAT CHANGES
 - New in 1.1: many more mall stores (Bath & Body Works, Hollister, H&M, Coach, Sephora, Pandora,
   Cinnabon...) and the shops of the towns (Louis Vuitton, Gucci, Tiffany & Co., Zara, GameStop, Best Buy,
   CVS, Walgreens, Waffle House, IHOP...).
+- New in 1.3: clothes, shoes, bags and watches you can wear (Nike, adidas, Levi's, Louis Vuitton,
+  Gucci, Rolex, Omega...), team shirts, a complete Nike store, and real products in groceries, bars and
+  pharmacies (Pepsi, Fanta, Monster, Lay's, Doritos, Budweiser, Corona, Advil...).
 - Gas stations: Shell, Exxon, Gulf, Sunoco, 76, Citgo, Buc-ee's, 7-Eleven, with their 3D letters.
 - Billboards and posters all over the state, in the style of the game's own ads.
 - The city: Miami flags, banners and seals, Miami-Dade Transit metro, Kaseya Center, Hard Rock Stadium,
@@ -62,18 +65,18 @@ GOOD TO KNOW
   %LOCALAPPDATA%\beer\cache-v07\dstorage, VIctory Suspect too (folder
   named in cache-folder.txt next to the launcher). After installing, close the game and empty that
   dstorage folder, or old signs can come back from afar.
-- Not in this package: phone app names and icons, car names, truck and bus liveries (they are in the
+- Not in this package: phone app names and icons, clothing names in the shop menus, car names, truck and bus liveries (they are in the
   car mod).
 - Dialogue, missions and subtitles keep the original names.
 - Some painted signs keep the old name from afar, most of them tiny. About fifty small shops and a few
-  posters (eCola, Pisswasser, Sprunk, Logger) are still the game's own.
+  posters are still the game's own.
 - Where a logo could not be redone cleanly (gothic or engraved letters, picture too small), the original
   is kept.
 - If nothing shows, look at mods\carswap\carswap.log.
 
 ------------------------------------------------------------------------------------------------
 
-WELCOME TO MIAMI - version 1.2
+WELCOME TO MIAMI - version 1.3
 
 Remplace les marques fictives de la ville par les vraies, et Vice City / Leonida par Miami / Florida.
 Ce paquet ne touche pas aux voitures : pour elles, il y a le mod "Vrais logos pour les voitures",
@@ -87,6 +90,9 @@ CE QUI CHANGE
 - Nouveau en 1.1 : beaucoup plus de boutiques des centres commerciaux (Bath & Body Works, Hollister, H&M,
   Coach, Sephora, Pandora, Cinnabon...) et les boutiques des villes (Louis Vuitton, Gucci, Tiffany & Co.,
   Zara, GameStop, Best Buy, CVS, Walgreens, Waffle House, IHOP...).
+- Nouveau en 1.3 : vetements, chaussures, sacs et montres a porter (Nike, adidas, Levi's, Louis
+  Vuitton, Gucci, Rolex, Omega...), maillots d'equipes, un magasin Nike complet, et de vrais produits dans les
+  epiceries, bars et pharmacies (Pepsi, Fanta, Monster, Lay's, Doritos, Budweiser, Corona, Advil...).
 - Stations-service : Shell, Exxon, Gulf, Sunoco, 76, Citgo, Buc-ee's, 7-Eleven, avec leurs lettres en 3D.
 - Panneaux publicitaires et affiches dans tout l'etat, dans le style des pubs du jeu.
 - La ville : drapeaux, banderoles et sceaux de Miami, metro Miami-Dade Transit, Kaseya Center,
@@ -137,11 +143,11 @@ BON A SAVOIR
   %LOCALAPPDATA%\beer\cache-v07\dstorage, VIctory Suspect aussi
   (dossier indique dans cache-folder.txt a cote du lanceur). Apres une installation, ferme le jeu et vide
   ce dossier dstorage, sinon d'anciennes enseignes peuvent revenir de loin.
-- Pas dans ce paquet : les noms des applis du telephone et leurs icones, les noms des voitures, les
+- Pas dans ce paquet : les noms des applis du telephone et leurs icones, les noms des vetements dans les menus, les noms des voitures, les
   livrees des camions et bus (elles sont dans le mod des voitures).
 - Les dialogues, missions et sous-titres gardent les noms d'origine.
 - Certaines enseignes peintes gardent l'ancien nom de loin, la plupart minuscules. Une cinquantaine de petites
-  boutiques et quelques affiches (eCola, Pisswasser, Sprunk, Logger) restent celles du jeu.
+  boutiques et quelques affiches restent celles du jeu.
 - Quand un logo ne pouvait pas etre refait proprement (lettres gothiques ou gravees, image trop petite),
   l'original est garde.
 - Si rien n'apparait, regarde mods\carswap\carswap.log.

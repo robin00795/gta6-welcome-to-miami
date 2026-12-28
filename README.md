@@ -4,7 +4,7 @@
 
 ## ➡️ Download the mod
 
-Take `Welcome-to-Miami-1.2.zip` from the [releases page](../../releases/latest). The green "Code" button only gives this page and its pictures, which do not install.
+Take `Welcome-to-Miami-1.3.zip` from the [releases page](../../releases/latest). The green "Code" button only gives this page and its pictures, which do not install.
 
 Replaces the city's made-up brands with the real ones, and turns Vice City and Leonida into **Miami** and **Florida**.
 Works on GTA VI, Xbox build **1.0.2.1**, with a launcher that loads `.dll` mods. Offline only.
@@ -55,6 +55,16 @@ This mod leaves the cars alone. For real car badges and names, use [Real Car Log
 **Billboards and adverts**
 - Real brands all over the state, made in the style of the game's own ads.
 - Examples: Coca-Cola, Sprite, Budweiser, Corona, Rolex, Ferrari, Home Depot, Kellogg's, Instagram and Uber.
+
+**Clothes and watches** (new in 1.3)
+- The clothes, shoes, caps, bags and watches you can wear, and those of passers-by, carry real brands: Nike, adidas, Puma, Levi's, Lacoste, Supreme, Louis Vuitton, Gucci, Chanel, Prada, Versace, Rolex, Omega, Patek Philippe, Casio G-SHOCK and more.
+- Team shirts: Dolphins, Heat, Marlins, Inter Miami, Florida State.
+- The names in the shop menus stay the game's own.
+
+**Nike store and shelves** (new in 1.3)
+- A complete Nike store downtown, inside and out.
+- Real products in groceries, bars and pharmacies: drinks, crisps, sweets, beers, medicines and magazines.
+- Samsung televisions, DeWalt tools, Rust-Oleum paint, FPL power company.
 
 **Props**
 - Drink machines and fridges: Sprite, Coca-Cola, Dr Pepper and Monster.
@@ -118,11 +128,12 @@ Each `build.cmd` compiles its part. It needs Visual Studio (C++ tools), and Rust
 ## Known limits
 
 - Dialogue, missions and subtitles keep the original names.
-- Phone app names and icons are not in this package.
+- Phone app names and icons, and the names of clothes in the shop menus, are not in this package.
+- Version 1.3 was checked outside the game only so far.
 - About fifty small shops keep their made-up name, because no clean real logo was found for them.
 - Truck and bus liveries are in the Real Car Logos mod.
 - Some painted signs and adverts still show the old name from afar. Most are tiny.
-- A few posters are still the game's own, such as eCola, Pisswasser, Sprunk and Logger.
+- A few posters are still the game's own.
 - Where a logo could not be redone cleanly, the game's original is kept. That covers gothic or engraved lettering and pictures too small for the logo.
 - Some brands have no real counterpart, so they stay as they are: cigar brands, radio stations, Los Santos and Liberty City references.
 - Another carswap mod that changes the same buildings or pictures may conflict. The installer warns you.
