@@ -1,10 +1,19 @@
 # Welcome to Miami 1.4
 
-A much lighter loader, the clothes missing from 1.3, and more than a thousand pictures redone in the shops and streets.
+Real names on the map, CNF support, a much lighter loader, the clothes missing from 1.3, and more than a thousand pictures redone in the shops and streets.
 
 **Download:** `Welcome-to-Miami-1.4.zip` below. Close the game, unzip it, run `Install.bat`, then empty your launcher's cache. It replaces an older version by itself.
 
 ## New since 1.3
+
+**Names on the map** (new)
+- 838 names of places, shops, banks, hotels, stations and gas stations, in the 13 game languages: Hard Rock Stadium, Kaseya Center, Miami Beach, Little Havana, MIA, PortMiami, Lake Okeechobee, Publix, Burger King, Bank of America and more.
+- They follow the signs of this mod. A few made-up towns keep their name (Port Gellhorn, Hamlet, Ocean Beach).
+- With Real Car Logos, update it to 2.4 too: car names and place names share one text table, and both then show together.
+
+**CNF** (new)
+- Works with CNF, through [cnf-loader](https://github.com/scarlettdoppler/cnf-loader/releases) (to install first, not included). Give the CNF folder to the installer. Then empty CNF's caches in its settings, System tab, or old brands stay on screen.
+- I play on CNF with these logos and this way of loading them. The zip itself was only tested on a copy of the folders.
 
 **Frame rate and memory** (new loader, the same as Real Car Logos 2.4)
 - Much lighter. The patches are now read from the disk when the game needs them, instead of being copied into memory at start: in a test outside the game with about 145 patches, the memory the loader takes for itself fell from 8.5 GB to 19 MB, and its start from 1.9 to 0.06 seconds.
@@ -31,7 +40,7 @@ A much lighter loader, the clothes missing from 1.3, and more than a thousand pi
 - Randy's whiteboard at the car dealer lists the real car names (asked by a player).
 - One of the phones people hold is now shaped like an iPhone, with its three lenses.
 
-Checked outside the game (pictures and models read back the way the loader gives them), not confirmed in the game yet: tell me what you see. The names written by the game itself (map, menus, phone apps) are still its own.
+Checked outside the game (pictures and models read back the way the loader gives them), not confirmed in the game yet: tell me what you see. The names of the phone apps and of the clothes in the shop menus are still the game's own.
 
 ## New since 1.2 (version 1.3)
 
@@ -87,7 +96,7 @@ About fifteen small products and a few engraved coasters keep the game's name, f
 ## You need
 
 - GTA VI, Xbox build 1.0.2.1;
-- a launcher that loads `.dll` mods;
+- a launcher that loads `.dll` mods, or CNF with [cnf-loader](https://github.com/scarlettdoppler/cnf-loader/releases);
 - about 12 GB free.
 
 **Empty the `dstorage` cache after updating**, or old signs can come back from afar. The README says where it is.

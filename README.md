@@ -22,6 +22,8 @@ This mod leaves the cars alone. For real car badges and names, use [Real Car Log
 
 ## What's new in 1.4
 
+- **Real names on the map:** 838 names of places, shops, banks, hotels and gas stations, in the 13 game languages. Hard Rock Stadium, Kaseya Center, Miami Beach, Little Havana, MIA, Publix, Burger King and more.
+- **Works with CNF,** through [cnf-loader](https://github.com/scarlettdoppler/cnf-loader/releases) ([how to](#with-cnf)).
 - **Lighter loader:** patches are read from the disk instead of filling the memory, and the setting a player linked to large fps drops on Tequila is gone. The fps gain is not measured in the game yet.
 - **Clothes repaired:** 1.3 went out without a large part of them. They are all here.
 - **No more old names engraved** under the new logos, such as on Starbucks and Checkers.
@@ -35,6 +37,7 @@ Full list in the [release notes](RELEASE-1.4.md).
 **Miami and Florida**
 - Vice City becomes Miami and Leonida becomes Florida on flags, banners, city seals, monuments and the hill letters seen from afar.
 - Highway signs show the real road and place names.
+- The names of places and shops on the map are real too.
 - Florida licence plates.
 - The metro becomes Miami-Dade Transit.
 
@@ -92,6 +95,7 @@ Full list in the [release notes](RELEASE-1.4.md).
 
 - GTA VI, Xbox build **1.0.2.1**. With another version or changed game files, the installer tells you what differs and asks if you want to continue.
 - A launcher that loads the `.dll` files of its `mods` folder: VIctory Suspect, VIctory, Vodka, Larp, Bandaid, LMB (0.9 too), BEER, Hustler or Tequila. Seen in game with LMB 0.8.1 and BEER; LMB 0.9, Hustler and Tequila were only tested outside the game so far.
+- Or CNF with [cnf-loader](https://github.com/scarlettdoppler/cnf-loader/releases), see [With CNF](#with-cnf).
 - About 12 GB free on the drive of the `mods` folder.
 
 ## Install
@@ -117,6 +121,12 @@ Some launchers keep a copy of the game files. If you don't empty it, old signs c
 | Beer | `%LOCALAPPDATA%\beer\cache-v07\dstorage` |
 | VIctory Suspect | the folder named in `cache-folder.txt`, next to the launcher |
 
+### With CNF
+
+CNF does not load mods by itself. Install [cnf-loader](https://github.com/scarlettdoppler/cnf-loader/releases) first (a free mod loader by scarlettdoppler, not included here), then run `Install.bat` and give **the CNF folder** instead of a `mods` folder: the installer finds `bin\mods`, and tells you if cnf-loader is missing.
+
+CNF also keeps pictures it has already shown. After installing, updating or removing the mod, open CNF's settings, **System** tab, and empty its caches. Or close the game and empty the `texture_cache` and `zlib_cache` folders in `%LOCALAPPDATA%\cnf`. Otherwise old brands stay on screen, often until you come close.
+
 ## How it works
 
 The download holds neither the game's models nor its pictures, only the changes. The installer reads **your** game files and builds the patches from them.
@@ -137,7 +147,8 @@ Each `build.cmd` compiles its part. It needs Visual Studio (C++ tools), and Rust
 
 ## Known limits
 
-- Dialogue, missions and subtitles keep the original names.
+- Dialogue, subtitles and most mission texts keep the original names, and so do a few made-up towns on the map (Port Gellhorn, Hamlet, Ocean Beach).
+- With Real Car Logos, update both mods: 2.4 and 1.4 share the text table that holds the names.
 - Phone app names and icons, and the names of clothes in the shop menus, are not in this package.
 - Version 1.4 was checked outside the game only so far.
 - About fifty small shops keep their made-up name, because no clean real logo was found for them.

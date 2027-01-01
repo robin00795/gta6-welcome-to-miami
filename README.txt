@@ -16,7 +16,8 @@ WHAT CHANGES
 - New in 1.3: clothes, shoes, bags and watches you can wear (Nike, adidas, Levi's, Louis Vuitton,
   Gucci, Rolex, Omega...), team shirts, a complete Nike store, and real products in groceries, bars and
   pharmacies (Pepsi, Fanta, Monster, Lay's, Doritos, Budweiser, Corona, Advil...).
-- New in 1.4: a much lighter loader, the clothes that were missing from 1.3, no more old names engraved
+- New in 1.4: real names of places and shops on the map (838 names), works with CNF, a much lighter
+  loader, the clothes that were missing from 1.3, no more old names engraved
   under the new logos, and more than a thousand pictures redone (murals, groceries, bars, tobacco,
   pharmacy, electronics, payment logos).
 - Gas stations: Shell, Exxon, Gulf, Sunoco, 76, Citgo, Buc-ee's, 7-Eleven, with their 3D letters.
@@ -34,6 +35,7 @@ YOU NEED
 - a launcher that loads the .dll files of its "mods" folder: VIctory Suspect, VIctory, Vodka, Larp,
   Bandaid, LMB (0.9 too), BEER, Hustler, Tequila. Seen in game with LMB 0.8.1 and BEER; LMB 0.9,
   Hustler and Tequila were only tested outside the game. Another launcher of this kind may work too;
+  Also CNF, with cnf-loader: see "WITH CNF" below;
 - about 12 GB free on the drive of the mods folder.
 
 INSTALL
@@ -42,6 +44,15 @@ INSTALL
 3. Run Install.bat, give the game folder (the one with game_scarlett_master.exe), then the mods
    folder. Building takes about ten minutes.
 4. Empty your launcher's cache if it has one (see below).
+
+WITH CNF
+1. CNF does not load mods by itself: install cnf-loader first (free, by scarlettdoppler, not included here):
+   https://github.com/scarlettdoppler/cnf-loader/releases
+2. Run Install.bat and give the CNF folder instead of a mods folder. The installer finds bin\mods, and
+   tells you if cnf-loader is missing.
+3. Empty CNF's caches: settings, System tab. Or close the game and empty the texture_cache and zlib_cache
+   folders in %LOCALAPPDATA%\cnf. Otherwise old brands stay on screen, often until you come close.
+   Do it again after each update.
 
 UPDATE
 Do the same: the installer replaces the older version.
@@ -70,7 +81,8 @@ GOOD TO KNOW
   dstorage folder, or old signs can come back from afar.
 - Not in this package: phone app names and icons, clothing names in the shop menus, car names, truck and bus liveries (they are in the
   car mod).
-- Dialogue, missions and subtitles keep the original names.
+- Dialogue, subtitles and most mission texts keep the original names, and so do a few made-up towns on the map.
+- With Real Car Logos, update both mods: 2.4 and 1.4 share the text table that holds the names.
 - Some painted signs keep the old name from afar, most of them tiny. About fifty small shops and a few
   posters are still the game's own.
 - Where a logo could not be redone cleanly (gothic or engraved letters, picture too small), the original
@@ -96,7 +108,8 @@ CE QUI CHANGE
 - Nouveau en 1.3 : vetements, chaussures, sacs et montres a porter (Nike, adidas, Levi's, Louis
   Vuitton, Gucci, Rolex, Omega...), maillots d'equipes, un magasin Nike complet, et de vrais produits dans les
   epiceries, bars et pharmacies (Pepsi, Fanta, Monster, Lay's, Doritos, Budweiser, Corona, Advil...).
-- Nouveau en 1.4 : un chargeur bien plus leger, les vetements qui manquaient dans la 1.3, plus d'anciens noms
+- Nouveau en 1.4 : vrais noms de lieux et de magasins sur la carte (838 noms), compatible avec CNF, un
+  chargeur bien plus leger, les vetements qui manquaient dans la 1.3, plus d'anciens noms
   graves sous les nouveaux logos, et plus de mille images refaites (fresques, epicerie, bars, tabac,
   pharmacie, electronique, moyens de paiement).
 - Stations-service : Shell, Exxon, Gulf, Sunoco, 76, Citgo, Buc-ee's, 7-Eleven, avec leurs lettres en 3D.
@@ -115,6 +128,7 @@ IL TE FAUT
 - un lanceur qui charge les fichiers .dll de son dossier "mods" : VIctory Suspect, VIctory, Vodka, Larp,
   Bandaid, LMB (0.9 aussi), BEER, Hustler, Tequila. Vu en jeu avec LMB 0.8.1 et BEER ; LMB 0.9, Hustler
   et Tequila n'ont ete testes que hors du jeu. Un autre lanceur de ce genre peut marcher aussi ;
+  Aussi CNF, avec cnf-loader : voir "AVEC CNF" ;
 - environ 12 Go libres sur le disque du dossier mods.
 
 INSTALLER
@@ -123,6 +137,15 @@ INSTALLER
 3. Lance Install.bat, donne le dossier du jeu (celui qui contient game_scarlett_master.exe)
    puis le dossier mods. La fabrication prend une dizaine de minutes.
 4. Vide le cache de ton lanceur s'il en a un (voir plus bas).
+
+AVEC CNF
+1. CNF ne charge pas de mods tout seul : installe d'abord cnf-loader (gratuit, de scarlettdoppler, pas fourni ici) :
+   https://github.com/scarlettdoppler/cnf-loader/releases
+2. Lance Install.bat et donne le dossier de CNF a la place du dossier mods. L'installeur trouve bin\mods
+   et previent si cnf-loader manque.
+3. Vide les caches de CNF : reglages, onglet System. Ou, jeu ferme, vide les dossiers texture_cache et
+   zlib_cache de %LOCALAPPDATA%\cnf. Sinon d'anciennes marques restent a l'ecran, souvent jusqu'a ce que
+   tu t'approches. A refaire apres chaque mise a jour.
 
 METTRE A JOUR
 Fais pareil : l'installeur remplace l'ancienne version.
@@ -151,7 +174,8 @@ BON A SAVOIR
   ce dossier dstorage, sinon d'anciennes enseignes peuvent revenir de loin.
 - Pas dans ce paquet : les noms des applis du telephone et leurs icones, les noms des vetements dans les menus, les noms des voitures, les
   livrees des camions et bus (elles sont dans le mod des voitures).
-- Les dialogues, missions et sous-titres gardent les noms d'origine.
+- Les dialogues, les sous-titres et la plupart des textes de mission gardent les noms d'origine, comme quelques villes fictives de la carte.
+- Avec Real Car Logos, mets les deux mods a jour : la 2.4 et la 1.4 partagent la table de textes qui contient les noms.
 - Certaines enseignes peintes gardent l'ancien nom de loin, la plupart minuscules. Une cinquantaine de petites
   boutiques et quelques affiches restent celles du jeu.
 - Quand un logo ne pouvait pas etre refait proprement (lettres gothiques ou gravees, image trop petite),
