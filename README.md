@@ -4,7 +4,7 @@
 
 ## ➡️ Download the mod
 
-Take `Welcome-to-Miami-1.3.zip` from the [releases page](../../releases/latest). The green "Code" button only gives this page and its pictures, which do not install.
+Take `Welcome-to-Miami-1.4.zip` from the [releases page](../../releases/latest). The green "Code" button only gives this page and its pictures, which do not install.
 
 Replaces the city's made-up brands with the real ones, and turns Vice City and Leonida into **Miami** and **Florida**.
 Works on GTA VI, Xbox build **1.0.2.1**, with a launcher that loads `.dll` mods. Offline only.
@@ -19,6 +19,16 @@ This mod leaves the cars alone. For real car badges and names, use [Real Car Log
 |---|---|
 | ![Starbucks downtown](docs/images/starbucks.jpg) | ![Hard Rock Cafe at Bayside](docs/images/hard-rock-cafe.jpg) |
 | ![Nathan's Famous downtown](docs/images/nathans-famous.jpg) | |
+
+## What's new in 1.4
+
+- **Lighter loader:** patches are read from the disk instead of filling the memory, and the setting a player linked to large fps drops on Tequila is gone. The fps gain is not measured in the game yet.
+- **Clothes repaired:** 1.3 went out without a large part of them. They are all here.
+- **No more old names engraved** under the new logos, such as on Starbucks and Checkers.
+- **More than a thousand pictures redone:** murals, signs, groceries, bars, tobacco, pharmacy, electronics, tools and payment logos.
+- **Randy's whiteboard** lists the real car names.
+
+Full list in the [release notes](RELEASE-1.4.md).
 
 ## What it does
 
@@ -129,7 +139,7 @@ Each `build.cmd` compiles its part. It needs Visual Studio (C++ tools), and Rust
 
 - Dialogue, missions and subtitles keep the original names.
 - Phone app names and icons, and the names of clothes in the shop menus, are not in this package.
-- Version 1.3 was checked outside the game only so far.
+- Version 1.4 was checked outside the game only so far.
 - About fifty small shops keep their made-up name, because no clean real logo was found for them.
 - Truck and bus liveries are in the Real Car Logos mod.
 - Some painted signs and adverts still show the old name from afar. Most are tiny.

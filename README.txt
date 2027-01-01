@@ -1,4 +1,4 @@
-WELCOME TO MIAMI - version 1.3
+WELCOME TO MIAMI - version 1.4
 (Version francaise plus bas)
 
 Replaces the city's made-up brands with the real ones, and Vice City / Leonida with Miami / Florida.
@@ -16,6 +16,9 @@ WHAT CHANGES
 - New in 1.3: clothes, shoes, bags and watches you can wear (Nike, adidas, Levi's, Louis Vuitton,
   Gucci, Rolex, Omega...), team shirts, a complete Nike store, and real products in groceries, bars and
   pharmacies (Pepsi, Fanta, Monster, Lay's, Doritos, Budweiser, Corona, Advil...).
+- New in 1.4: a much lighter loader, the clothes that were missing from 1.3, no more old names engraved
+  under the new logos, and more than a thousand pictures redone (murals, groceries, bars, tobacco,
+  pharmacy, electronics, payment logos).
 - Gas stations: Shell, Exxon, Gulf, Sunoco, 76, Citgo, Buc-ee's, 7-Eleven, with their 3D letters.
 - Billboards and posters all over the state, in the style of the game's own ads.
 - The city: Miami flags, banners and seals, Miami-Dade Transit metro, Kaseya Center, Hard Rock Stadium,
@@ -76,7 +79,7 @@ GOOD TO KNOW
 
 ------------------------------------------------------------------------------------------------
 
-WELCOME TO MIAMI - version 1.3
+WELCOME TO MIAMI - version 1.4
 
 Remplace les marques fictives de la ville par les vraies, et Vice City / Leonida par Miami / Florida.
 Ce paquet ne touche pas aux voitures : pour elles, il y a le mod "Vrais logos pour les voitures",
@@ -93,6 +96,9 @@ CE QUI CHANGE
 - Nouveau en 1.3 : vetements, chaussures, sacs et montres a porter (Nike, adidas, Levi's, Louis
   Vuitton, Gucci, Rolex, Omega...), maillots d'equipes, un magasin Nike complet, et de vrais produits dans les
   epiceries, bars et pharmacies (Pepsi, Fanta, Monster, Lay's, Doritos, Budweiser, Corona, Advil...).
+- Nouveau en 1.4 : un chargeur bien plus leger, les vetements qui manquaient dans la 1.3, plus d'anciens noms
+  graves sous les nouveaux logos, et plus de mille images refaites (fresques, epicerie, bars, tabac,
+  pharmacie, electronique, moyens de paiement).
 - Stations-service : Shell, Exxon, Gulf, Sunoco, 76, Citgo, Buc-ee's, 7-Eleven, avec leurs lettres en 3D.
 - Panneaux publicitaires et affiches dans tout l'etat, dans le style des pubs du jeu.
 - La ville : drapeaux, banderoles et sceaux de Miami, metro Miami-Dade Transit, Kaseya Center,
