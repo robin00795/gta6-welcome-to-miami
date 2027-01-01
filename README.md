@@ -9,7 +9,7 @@ Take `Welcome-to-Miami-1.4.zip` from the [releases page](../../releases/latest).
 Replaces the city's made-up brands with the real ones, and turns Vice City and Leonida into **Miami** and **Florida**.
 Works on GTA VI, Xbox build **1.0.2.1**, with a launcher that loads `.dll` mods. Offline only.
 
-This mod leaves the cars alone. For real car badges and names, use [Real Car Logos](https://github.com/robin00795/gta6-real-car-logos): the two mods work together.
+This mod leaves the cars alone. For real car badges and names, use [Real Car Logos](https://github.com/robin00795/gta6-real-car-logos): the two mods work together. The [Refuel Mod](https://github.com/robin00795/gta6-refuel-mod) works with both.
 
 ![Kaseya Center](docs/images/kaseya-center.jpg)
 
